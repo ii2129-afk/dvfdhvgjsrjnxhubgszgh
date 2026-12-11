@@ -1,0 +1,181 @@
+#__PrivCrochet_version:1
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: -244,-23
+__PrivCrochet_tags: 
+title: Cutscene 1, Sabraze's Room
+---
+-> ...
+-> I appear to have overslept.
+-> Oh, well.
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 49,176
+__PrivCrochet_tags: 
+title: Cutscene 2, Castle
+---
+Old Man: There you are, Sabraze!
+Old Man: You slept like the dead. I'd begun to worry. 
+-> Good morrow to you, father. (What was his name again...?)
+Old Man: In any case, today's important.
+Old Man: You'd only been created recently, so I figured it would be best to give you a chance to rest first...
+Old Man: But by now, the time is ripe for you to gain a little experience.
+Old Man: Don't worry, you won't be going too far. I'd like you to go to three places today.
+-> (But the castle is massive!? The lack of decoration only worsens the feeling...)
+Old Man: Ah! By the way, you're due for a meeting in a few minutes.
+-> Pardon me!?
+-> And you had not the foresight to notify me before?
+Old Man: Sorry, sorry. You should learn a lot from it, though.
+Old Man: The meeting room is just behind us, a little to the right.
+Old Man: Hurry!
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 310,405
+__PrivCrochet_tags: 
+title: Cutscene 3, Meeting Room
+---
+-> It's... larger than expected.
+-> *Too* large.
+-> (How does anyone here do anything productive!?)
+-> (I might as well give an earnest attempt at listening... It seems to be starting.)
+-> (...)
+-> (......)
+-> (............)
+-> (It's all self-important drivel...)
+-> (Nothing of import is truly being said here. Everyone is trying to inflate their egos, and nothing more.)
+-> (How utterly bleak...)
+-> (I suppose I can leave now, though. Good.)
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 539,165
+__PrivCrochet_tags: 
+title: Cutscene 4, Castle
+---
+Old Man: You're back! So, how did it go?
+-> What, pray tell, do you intend to show me through all this?
+Old Man: Well, in short, you'll need to have seen things for yourself before you can rule. Only then will you develop the foresight to make our most important choices.
+-> That wording... Are you shouldering your burdens onto me?
+Old Man: I-It's not that at all! And I understand your concerns.
+Old Man: It'll be your choice on how best to lead.
+Old Man: I have faith in you. Everyone in the kingdom does. With your help, we'll usher in a future without strife.
+-> ...Hmph.
+Old Man: You should visit the castle's laboratory next. Our science industries are thriving, you know!
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 802,-38
+__PrivCrochet_tags: 
+title: Cutscene 5, Lab
+---
+-> It's...
+-> It's actually well put-together.
+Scientist: Oh! Hello!
+Scientist: You're the soon-to-be ruler, I assume?
+-> Yes. A pleasure to make your acquaintance.
+Scientist: Good, good! In that case, I'll show you around.
+Scientist: Don't mind the frogs, by the way. We've been trying to get rid of them for a while...
+-> (*Frogs*?????????)
+Scientist: We've made strides in scientific improvement, especially in the past few decades, you see.
+Scientist: Through that, many of our fears are now remnants of the past. Hunger, war, and the like nothing to worry about now.
+Scientist: Although, after the state of affairs had improved so much, we weren't sure how to maintain the peace.
+-> ?
+Scientist: And so, we made someone, a shining beacon who wouldn't hold the hatred and biases of humanity.
+Scientist: Someone who could make sure that we'd stay in a paradise...
+Scientist:...That is to say, you.
+-> I'm well aware.
+-> Then, I pose this question to you. is that such a good thing?
+Scientist: Hm?
+-> Is putting the world's burdens on a single person such a wise move?
+-> If I reject my fate, then everyone's world of perfect happiness will instead be a waking nightmare for me.
+-> Knowing that, could you go through with it?
+-> Your intentions strike me as kind... but naive. It isn't only you, either.
+Scientist: I-I see...
+Scientist: That's certainly another way to look at it. 
+Scientist: This is a completely novel direction we're headed, so there's still an opportunity to discuss how best to approach the future.
+Scientist: I could put in a word for you so that you'll be able to speak for yourself in the future. 
+Scientist: I have to admit, this is really personal, but I went into science because I wanted to make the world better...
+Scientist: So, I want everyone to be happy... You included.
+-> Do not lose that hope.
+-> With a steady direction, it can continue to make a difference.
+-> (It's about time I headed back...)
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 1088,176
+__PrivCrochet_tags: 
+title: Cutscene 6, Castle
+---
+Old Man: Hello again, Sabraze. What did you think this time?
+-> 'Tis a relief to know your intentions are good, however misplaced they may be.
+Old Man: Ahem... Your concerns are understandable. Truly. And it'd be remiss of me to not properly address them.
+Old Man: But there is one more thing I want you to see.
+Old Man: After that, you can return here and tell me what you've learned, and whether you want to take up the role you've been given.
+Old Man: It is a difficult choice, but it's yours to make.
+Old Man: Please just weigh the options first...
+Old Man: Now, there's someone outside. I think they might be asking for help with something.
+Old Man: You should go and talk to them to see what's wrong.
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 1336,417
+__PrivCrochet_tags: 
+title: Cutscene 7, Outside
+---
+Kid: Oh! Oh! Over here!
+-> Hello.
+Kid: You're the person who's gonna help everyone, right?
+Kid: Then help!!!
+Kid: I don't know what to do... I've been wanting to see my aunt.
+Kid: She's sick. She lives past that path, and...
+Kid: No matter what, there's always monsters there! I can't go through!
+Kid: And I've asked guards to help make them go away already. But they always keep coming back!
+-> Interesting...
+-> (This may be an issue that goes beyond simpler measures, then.)
+-> (It might do more good to look at the root of the issue than to trim its branches...)
+-> (Though, I want to see their strength for myself.)
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 1570,185
+__PrivCrochet_tags: 
+title: Cutscene 8, Castle
+---
+Old Man: That was quick. Were you able to help them?
+-> I'm afraid not. The issue runs deep.
+-> Not to mention, I've noticed the same is true for the lab, what with the frogs...
+Old Man: What do you mean?
+-> If things are as they say, the world's problems have been solved.
+-> However, more have appeared in their stead.
+-> The lab is state-of-the-art, yet it's been overrun...
+-> The paths aren't safe to traverse, either. The person who summoned me was a child who wanted to see their relative.
+-> And instead of taking any real action, those in charge twiddle their thumbs.
+-> They hope to keep a future they're not even bothering to grasp.
+Old Man: We all have to do more. For that perfect future...
+-> Perfect?
+-> After all this, you truly believe a perfect world is possible?
+-> Perish the thought. The dream of a paradise is a lie.
+-> And perhaps that is for the better... 
+-> It feels more rewarding to seize imperfection with one's own hands. It is being human.
+Old Man: ...
+Old Man: You have a point.
+Old Man: What will *you* do, though?
+-> Seeing the goodwill of those I've met has given me hope for this place yet.
+-> With that said, I will choose to stay...
+-> But I am not infallible, nor am I a perfect guiding figure.
+-> I should not be worshiped.
+-> Is that clear?
+Old Man: It is. 
+Old Man: I have to admit, I feel like I've been blindsided.
+Old Man: The idea of a world with no suffering sounds tempting,
+Old Man: but it seems there are other problems already starting to manifest.
+Old Man: We'll just do what we can, then...
+-> Day by day.
+-> Please believe in me, but not solely. I will reciprocate it.
+-> After all, the issues which lay at the heart of a system are best solved with others to offer perspective.
+-> Now...
+-> Let us begin.
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 1129,547
+__PrivCrochet_tags: 
+title: Cutscene 6.5, Outside
+---
+-> The field is practically endless...
+-> Incredibly dilapidated, to boot. *That* is a real attempt at walling a path off?
+-> I'd best be careful.
+===
